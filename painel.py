@@ -81,10 +81,6 @@ btn_limpeza.grid(row=0, column=0, pady=8, padx=5)
 btn_diagnostico = tk.Button(frame_botoes, text="🔍 Rodar Diagnóstico", **estilo_btn_meu, command=acao_diagnostico)
 btn_diagnostico.grid(row=1, column=1, pady=8, padx=5)
 
-btn_instalacao = tk.Button(frame_botoes, text="🔧 Rodar Instalação de Apps", **estilo_btn_meu, 
-                           command=lambda: rodar_script_proprio("install.exe", precisa_console=False))
-btn_instalacao.grid(row=0, column=1, pady=8, padx=5)
-
 btn_backup = tk.Button(frame_botoes, text="📂 Criar Backup", **estilo_btn_meu, command=acao_backup)
 btn_backup.grid(row=1, column=0, pady=8, padx=5)
 
