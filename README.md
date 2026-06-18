@@ -28,7 +28,6 @@ O projeto foi desenhado de forma modular, onde cada script resolve uma dor real 
 
 * **Python 3.x**
 * **Bibliotecas Nativas (`os`, `sys`, `shutil`, `ctypes`):** Manipulação avançada de arquivos do sistema operacional Windows, caminhos dinâmicos e validação de permissões administrativas.
-* *(Insira aqui se usou alguma biblioteca externa como `psutil` para o hardware ou `colorama` para o painel)*
 
 ---
 
